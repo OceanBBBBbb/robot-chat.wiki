@@ -4,3 +4,4 @@ Welcome to the robot-chat wiki!
 图灵AI:https://www.kancloud.cn/turing/www-tuling123-com/718227
 
 效果：
+![效果图](https://github.com/OceanBBBBbb/robot-chat/blob/master/src/main/resources/templates/temp/chat-robot.png)
